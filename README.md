@@ -1,3 +1,13 @@
+## Which application should be used?
+
+This repository contains the original OOP version and the integrated version.
+
+For the combined OOP and Database Systems project, use:
+
+```powershell
+cd CropYield
+uv run python app.py
+
 # CropYield_OOP_project
 CropYield: Crop Yield Monitoring System
 Course: PROG211 -- Object-Oriented Programming 1
